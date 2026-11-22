@@ -7,7 +7,7 @@ package algorithm.day2;
  * 2. max：记录遍历过程中出现过的最长连续1长度
  * 3. 坑点：不要相邻比较，容易下标越界；必须分开保存当前值和最大值
  */
-class Solution {
+public class FindMaxConsecutiveOnes {
     public int findMaxConsecutiveOnes(int[] nums) {
         int cur = 0;
         int max = 0;
@@ -26,7 +26,7 @@ class Solution {
 
     // 测试main方法
     public static void main(String[] args) {
-        Solution sol = new Solution();
+        FindMaxConsecutiveOnes sol = new FindMaxConsecutiveOnes();
         // 测试用例1
         int[] nums1 = {1,1,0,1,1,1};
         System.out.println("测试用例1预期：3，实际：" + sol.findMaxConsecutiveOnes(nums1));
