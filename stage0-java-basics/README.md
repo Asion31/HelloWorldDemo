@@ -7,8 +7,8 @@
 | 周 | 主题 | 目录 |
 |---|---|---|
 | week1 | 环境搭建 + 第1章 | [week1-env-ch1](./week1-env-ch1) |
-| week2 | 第3章 类型/引用 + 第4章 方法/封装 | [week2-types-methods](./week2-types-methods) |
-| week3 | 第5章 数组 + 第6章 String/ArrayList + 第7章 继承/多态 | [week3-array-inherit](./week3-array-inherit) |
+| week2 | 第3章 类型/引用 + 第4章 方法/封装 + 第5章语法点（循环/类型转换/随机数） | [week2-types-methods](./week2-types-methods) |
+| week3 | 第5章 游戏综合实战 + 第6章 API/ArrayList + 第7章 继承/多态 | [week3-array-inherit](./week3-array-inherit) |
 | week4 | 第8章 接口/抽象类 + 第9章 构造器 + 第10章 static/包装类 | [week4-interface-ctor](./week4-interface-ctor) |
 | week5 | 第11章 异常 + 第12章 集合/泛型入门 | [week5-exception-collection](./week5-exception-collection) |
 | week6 | 第13–15章 通读 + 三个综合练习 + 阶段自测 | [week6-package-practice](./week6-package-practice) |
