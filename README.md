@@ -10,6 +10,7 @@
 ## 📂 当前已完成模块
 - [x] week1-env-ch1：环境搭建，JDK17+IDEA+Git，HelloWorld 运行实验（第1、2章）
 - [x] week2-types-methods：第3章 类型/引用 + 第4章 方法/封装 + 第5章语法点（Day1~Day5 完成，Day6 复盘收尾）
+- [ ] week3-array-inherit：第5章 游戏综合实战 + 第6章 API/ArrayList + 第7章 继承/多态（Day1 进行中）
 
 ## 📌 仓库规范
 1. 所有Demo保证本地可运行
